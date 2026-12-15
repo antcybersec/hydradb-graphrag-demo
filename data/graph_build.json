@@ -1,0 +1,9 @@
+{
+  "articles": 609,
+  "entities": 55820,
+  "relations": 6534,
+  "mentions": 33904,
+  "extraction": "spacy",
+  "seconds": 2231.6,
+  "llm_calls": 0
+}
